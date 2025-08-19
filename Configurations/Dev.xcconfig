@@ -1,0 +1,22 @@
+//
+//  dev.xcconfig
+//  Manifests
+//
+//  Created by junseoklee on 8/13/25.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+#include "Common.xcconfig"
+
+// 표시 이름/번들ID (원하면 네이밍 바꿔도 됨)
+APP_NAME = isolationPallycon (Dev)
+PRODUCT_BUNDLE_IDENTIFIER = dev.tuist.isolationPallycon.dev
+
+// API 등 환경 변수
+BASE_URL = api-dev.example.com
+
+// 컴파일 플래그
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+OTHER_SWIFT_FLAGS = $(inherited) -DDEBUG

@@ -1,0 +1,20 @@
+//
+//  release.xcconfig
+//  Manifests
+//
+//  Created by junseoklee on 8/13/25.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+#include "Common.xcconfig"
+
+APP_NAME = isolationPallycon
+PRODUCT_BUNDLE_IDENTIFIER = dev.tuist.isolationPallycon
+
+BASE_URL = api.example.com
+
+// 필요하면 RELEASE 플래그도 정의 가능
+SWIFT_ACTIVE_COMPILATION_CONDITIONS =
+OTHER_SWIFT_FLAGS = $(inherited)
